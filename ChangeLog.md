@@ -1,4 +1,4 @@
-**v4.0.0.0**:
+**v4.0.0.4**:
 * Add additional articles to database #27
 * Implement Hijri date converter #91
 * Detect when service is not running #132
