@@ -1,3 +1,13 @@
+**v4.2.0.0**:
+ * Make the articles & quotes database as a plugin #62
+ * Integrate masjids & centers into map #194
+ * Handle JSON results for checkins #201
+ * TutorialTip null pointer bug #205
+ * Allow generating entire month of calculations #215
+ * Implement HTML exporting #216
+ * Move compass from Help page to main screen #217
+ * Localization for Thai, German and other languages #221
+
 **v4.0.0.4**:
 * Add additional articles to database #27
 * Implement Hijri date converter #91
